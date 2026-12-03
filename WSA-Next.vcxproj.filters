@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- WSA-Next © 2026 Marek Wesołowski - wesmar -->
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
     <Filter Include="Application"><UniqueIdentifier>{fdd0a87a-282f-4294-bcc0-f410a5d21ae0}</UniqueIdentifier></Filter>
@@ -168,6 +169,7 @@
     <ClInclude Include="src\support\HostEvents.h"><Filter>Support</Filter></ClInclude>
     <ClCompile Include="src\support\Signature.cpp"><Filter>Support</Filter></ClCompile>
     <ClInclude Include="src\support\Signature.h"><Filter>Support</Filter></ClInclude>
+    <ClInclude Include="src\support\PathGuard.h"><Filter>Support</Filter></ClInclude>
     <ClInclude Include="src\bluetooth\Log.h"><Filter>Bluetooth</Filter></ClInclude>
     <ClInclude Include="src\bluetooth\Scanner.h"><Filter>Bluetooth</Filter></ClInclude>
   </ItemGroup>
